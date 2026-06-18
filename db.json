@@ -1,0 +1,304 @@
+{
+  "matHangs": [
+    {
+      "id": 1,
+      "maMatHang": "MH001",
+      "tenMatHang": "Laptop Dell Inspiron 15",
+      "donGia": 15500000,
+      "soLuongTon": 25,
+      "donViTinh": "Cái",
+      "moTa": "Laptop văn phòng Dell Inspiron 15, RAM 8GB"
+    },
+    {
+      "id": 2,
+      "maMatHang": "MH002",
+      "tenMatHang": "Chuột Logitech G502",
+      "donGia": 1250000,
+      "soLuongTon": 80,
+      "donViTinh": "Cái",
+      "moTa": "Chuột gaming Logitech G502 Hero"
+    },
+    {
+      "id": 3,
+      "maMatHang": "MH003",
+      "tenMatHang": "Bàn phím cơ Akko 3068",
+      "donGia": 1450000,
+      "soLuongTon": 45,
+      "donViTinh": "Cái",
+      "moTa": "Bàn phím cơ Akko 3068B Plus"
+    },
+    {
+      "id": 4,
+      "maMatHang": "MH004",
+      "tenMatHang": "Màn hình Samsung 27 inch",
+      "donGia": 5200000,
+      "soLuongTon": 15,
+      "donViTinh": "Cái",
+      "moTa": "Màn hình Samsung 27 inch FHD IPS"
+    },
+    {
+      "id": 5,
+      "maMatHang": "MH005",
+      "tenMatHang": "Tai nghe Sony WH-1000XM5",
+      "donGia": 7500000,
+      "soLuongTon": 30,
+      "donViTinh": "Cái",
+      "moTa": "Tai nghe chống ồn Sony WH-1000XM5"
+    },
+    {
+      "id": 6,
+      "maMatHang": "MH006",
+      "tenMatHang": "Ổ cứng SSD Samsung 1TB",
+      "donGia": 2100000,
+      "soLuongTon": 65,
+      "donViTinh": "Cái",
+      "moTa": "SSD Samsung 870 EVO 1TB SATA"
+    },
+    {
+      "id": 7,
+      "maMatHang": "MH007",
+      "tenMatHang": "RAM Kingston 16GB DDR4",
+      "donGia": 950000,
+      "soLuongTon": 100,
+      "donViTinh": "Thanh",
+      "moTa": "RAM Kingston Fury Beast 16GB DDR4 3200MHz"
+    },
+    {
+      "id": 8,
+      "maMatHang": "MH008",
+      "tenMatHang": "Webcam Logitech C920",
+      "donGia": 1800000,
+      "soLuongTon": 35,
+      "donViTinh": "Cái",
+      "moTa": "Webcam Logitech C920 HD Pro"
+    }
+  ],
+  "nhaCungCaps": [
+    {
+      "id": 1,
+      "maNCC": "NCC01",
+      "tenNCC": "Công ty TNHH Phong Vũ",
+      "diaChi": "117 Nguyễn Du, Q.1, TP.HCM",
+      "soDienThoai": "028 3925 1414"
+    },
+    {
+      "id": 2,
+      "maNCC": "NCC02",
+      "tenNCC": "Công ty CP Thế Giới Di Động",
+      "diaChi": "128 Trần Quang Khải, Q.1, TP.HCM",
+      "soDienThoai": "1800 1060"
+    },
+    {
+      "id": 3,
+      "maNCC": "NCC03",
+      "tenNCC": "Công ty TNHH An Phát",
+      "diaChi": "56 Lê Lợi, Q.1, TP.HCM",
+      "soDienThoai": "028 3821 9999"
+    }
+  ],
+  "daiLys": [
+    {
+      "id": 1,
+      "maDaiLy": "DL01",
+      "tenDaiLy": "Đại lý Hoàng Long",
+      "diaChi": "45 Lý Thường Kiệt, Q.10, TP.HCM",
+      "soDienThoai": "0909 123 456"
+    },
+    {
+      "id": 2,
+      "maDaiLy": "DL02",
+      "tenDaiLy": "Đại lý Minh Tuấn",
+      "diaChi": "78 Nguyễn Trãi, Q.5, TP.HCM",
+      "soDienThoai": "0912 654 321"
+    },
+    {
+      "id": 3,
+      "maDaiLy": "DL03",
+      "tenDaiLy": "Đại lý Phú Thành",
+      "diaChi": "12 Cách Mạng Tháng 8, Q.3, TP.HCM",
+      "soDienThoai": "0933 789 012"
+    },
+    {
+      "id": 4,
+      "maDaiLy": "DL04",
+      "tenDaiLy": "Đại lý Kim Ngân",
+      "diaChi": "90 Hai Bà Trưng, Q.1, TP.HCM",
+      "soDienThoai": "0977 456 789"
+    }
+  ],
+  "phieuNhaps": [
+    {
+      "id": 1,
+      "maPhieuNhap": "PN001",
+      "maNCC": "NCC01",
+      "tenNCC": "Công ty TNHH Phong Vũ",
+      "ngayNhap": "2026-06-10",
+      "chiTiet": [
+        {
+          "maMatHang": "MH001",
+          "tenMatHang": "Laptop Dell Inspiron 15",
+          "soLuong": 10,
+          "donGia": 14000000,
+          "thanhTien": 140000000
+        },
+        {
+          "maMatHang": "MH002",
+          "tenMatHang": "Chuột Logitech G502",
+          "soLuong": 30,
+          "donGia": 1100000,
+          "thanhTien": 33000000
+        }
+      ],
+      "tongTien": 173000000
+    },
+    {
+      "id": 2,
+      "maPhieuNhap": "PN002",
+      "maNCC": "NCC02",
+      "tenNCC": "Công ty CP Thế Giới Di Động",
+      "ngayNhap": "2026-06-12",
+      "chiTiet": [
+        {
+          "maMatHang": "MH005",
+          "tenMatHang": "Tai nghe Sony WH-1000XM5",
+          "soLuong": 15,
+          "donGia": 6800000,
+          "thanhTien": 102000000
+        }
+      ],
+      "tongTien": 102000000
+    },
+    {
+      "id": 3,
+      "maPhieuNhap": "PN003",
+      "maNCC": "NCC03",
+      "tenNCC": "Công ty TNHH An Phát",
+      "ngayNhap": "2026-06-15",
+      "chiTiet": [
+        {
+          "maMatHang": "MH003",
+          "tenMatHang": "Bàn phím cơ Akko 3068",
+          "soLuong": 20,
+          "donGia": 1300000,
+          "thanhTien": 26000000
+        },
+        {
+          "maMatHang": "MH006",
+          "tenMatHang": "Ổ cứng SSD Samsung 1TB",
+          "soLuong": 25,
+          "donGia": 1900000,
+          "thanhTien": 47500000
+        }
+      ],
+      "tongTien": 73500000
+    },
+    {
+      "maPhieuNhap": "PN252849",
+      "maNCC": "NCC02",
+      "tenNCC": "Công ty CP Thế Giới Di Động",
+      "ngayNhap": "2026-06-18",
+      "chiTiet": [
+        {
+          "maMatHang": "MH006",
+          "tenMatHang": "Ổ cứng SSD Samsung 1TB",
+          "soLuong": 5,
+          "donGia": 2100000,
+          "thanhTien": 10500000
+        }
+      ],
+      "tongTien": 10500000,
+      "id": 4
+    }
+  ],
+  "phieuXuats": [
+    {
+      "id": 1,
+      "maPhieuXuat": "PX001",
+      "maDaiLy": "DL01",
+      "tenDaiLy": "Đại lý Hoàng Long",
+      "ngayXuat": "2026-06-11",
+      "chiTiet": [
+        {
+          "maMatHang": "MH001",
+          "tenMatHang": "Laptop Dell Inspiron 15",
+          "soLuong": 5,
+          "donGia": 15500000,
+          "thanhTien": 77500000
+        },
+        {
+          "maMatHang": "MH002",
+          "tenMatHang": "Chuột Logitech G502",
+          "soLuong": 15,
+          "donGia": 1250000,
+          "thanhTien": 18750000
+        }
+      ],
+      "tongTien": 96250000
+    },
+    {
+      "id": 2,
+      "maPhieuXuat": "PX002",
+      "maDaiLy": "DL02",
+      "tenDaiLy": "Đại lý Minh Tuấn",
+      "ngayXuat": "2026-06-13",
+      "chiTiet": [
+        {
+          "maMatHang": "MH005",
+          "tenMatHang": "Tai nghe Sony WH-1000XM5",
+          "soLuong": 8,
+          "donGia": 7500000,
+          "thanhTien": 60000000
+        },
+        {
+          "maMatHang": "MH003",
+          "tenMatHang": "Bàn phím cơ Akko 3068",
+          "soLuong": 10,
+          "donGia": 1450000,
+          "thanhTien": 14500000
+        }
+      ],
+      "tongTien": 74500000
+    },
+    {
+      "id": 3,
+      "maPhieuXuat": "PX003",
+      "maDaiLy": "DL03",
+      "tenDaiLy": "Đại lý Phú Thành",
+      "ngayXuat": "2026-06-16",
+      "chiTiet": [
+        {
+          "maMatHang": "MH006",
+          "tenMatHang": "Ổ cứng SSD Samsung 1TB",
+          "soLuong": 12,
+          "donGia": 2100000,
+          "thanhTien": 25200000
+        }
+      ],
+      "tongTien": 25200000
+    },
+    {
+      "id": 4,
+      "maPhieuXuat": "PX004",
+      "maDaiLy": "DL01",
+      "tenDaiLy": "Đại lý Hoàng Long",
+      "ngayXuat": "2026-06-17",
+      "chiTiet": [
+        {
+          "maMatHang": "MH007",
+          "tenMatHang": "RAM Kingston 16GB DDR4",
+          "soLuong": 20,
+          "donGia": 950000,
+          "thanhTien": 19000000
+        },
+        {
+          "maMatHang": "MH004",
+          "tenMatHang": "Màn hình Samsung 27 inch",
+          "soLuong": 3,
+          "donGia": 5200000,
+          "thanhTien": 15600000
+        }
+      ],
+      "tongTien": 34600000
+    }
+  ]
+}
